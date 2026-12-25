@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Findventure: пять дней в лавке зелий</title>
+<meta name="claude:search" content="Findventure, браузерная мини-игра о финансовой грамотности. Игрок пять дней ведёт лавку зелий: закупает травы, обслуживает гостей на время, откладывает на аренду и подушку, решает, верить ли странным предложениям. Мультяшная лавка из дерева и камня.">
+<meta name="description" content="Мини-игра о деньгах: закупи травы, обслужи гостей, отложи на аренду и не поверь мошеннику.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1a1216">
+<link rel="icon" href="img/potion-red.webp" type="image/webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="game">
+  <header id="hud">
+    <div class="stat" title="Монеты"><img src="img/coin.webp" alt="Монеты"><b id="cash">0</b></div>
+    <div class="stat rent" title="Копилка на аренду"><img src="img/chest.webp" alt="Копилка на аренду"><span class="bar"><i id="rentBar"></i></span><b id="rentText"></b></div>
+    <div class="stat" title="Очки"><img src="img/star.webp" alt="Очки"><b id="score">0</b></div>
+    <button id="sound" type="button" aria-pressed="true" aria-label="Звук">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/><path class="off" d="M17 9.5l5 5M22 9.5l-5 5"/></svg>
+    </button>
+  </header>
+
+  <div id="dayline">
+    <b id="dayText">День 1 из 5</b>
+    <span class="bar"><i id="timeBar"></i></span>
+    <span id="mission"></span>
+  </div>
+
+  <section id="room" aria-label="Лавка">
+    <img class="prop shelf" src="img/shelf.webp" alt="">
+    <img class="prop cauldron" src="img/cauldron.webp" alt="">
+    <img class="prop rack" src="img/rack.webp" alt="">
+    <div id="sign" hidden>Лучшая лавка</div>
+    <div id="guests"></div>
+    <div id="streak" aria-hidden="true"></div>
+  </section>
+
+  <section id="counter" aria-label="Прилавок">
+    <div id="tip" role="status" hidden></div>
+    <div id="bottles"></div>
+  </section>
+
+  <div id="fx" aria-hidden="true"></div>
+  <div id="overlay" hidden><div id="panel" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+</main>
+<script src="js/economy.js"></script>
+<script src="js/texts.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
