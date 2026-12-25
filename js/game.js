@@ -505,7 +505,7 @@
       <div class="badges">${Object.entries(T.badges).map(([id, [img, name, how]]) =>
         `<div class="${r.badges[id] ? 'got' : ''}">${pic(img)}<b>${name}</b><small>${r.badges[id] ? 'Получено' : how}</small></div>`).join('')}</div>
       <div class="row">${button('budget', 'Посчитать свой бюджет', 'main')}${button('again', 'Сыграть ещё раз')}${button('share', 'Поделиться')}</div>
-      <p class="small" id="shared" role="status"></p>`;
+      <p class="small credit">Анимации сделаны с помощью ИИ-ассистента Claude.</p>`;
     for (;;) {
       const act = await show(html);
       if (act === 'again') { g = null; prevDefects = 0; return start(); }

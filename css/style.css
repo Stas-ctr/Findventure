@@ -132,6 +132,7 @@ h3 { font-size: 21px; margin-top: 18px; }
 .cover img { height: 126px; margin: 0 -7px; } .cover .mid { height: 150px; z-index: 1; }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0 6px; padding: 0; list-style: none; text-align: center; line-height: 1.15; font-size: 17px; }
 .steps img { height: 58px; margin: 0 auto 7px; }
+.credit { margin: 16px 0 0; text-align: center; }
 .cover ~ .small { text-align: center; margin: 10px 0 0; }
 
 .herb { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 6px 12px; padding: 10px 0; border-top: 2px solid #b98f55; }

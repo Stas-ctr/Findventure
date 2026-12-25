@@ -93,4 +93,4 @@ docs/               снимки экрана и сценарий видео
 | Музыка | [Medieval: The Old Tower Inn](https://opengameart.org/content/medieval-the-old-tower-inn), RandomMind, CC0 |
 | Шрифт Podkova | [SIL Open Font License](fonts/Podkova-OFL.txt) |
 
-Код и тексты подготовлены с помощью ИИ-ассистента Claude. Чужие бренды и логотипы не используются.
+Код, тексты и анимации подготовлены с помощью ИИ-ассистента Claude. Чужие бренды и логотипы не используются.
